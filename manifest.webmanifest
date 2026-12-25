@@ -1,7 +1,7 @@
 {
   "name": "廁所在哪",
   "short_name": "廁所在哪",
-  "description": "台南公廁地圖",
+  "description": "台灣公廁地圖",
   "lang": "zh-Hant-TW",
   "start_url": "/toilet-map/",
   "scope": "/toilet-map/",
