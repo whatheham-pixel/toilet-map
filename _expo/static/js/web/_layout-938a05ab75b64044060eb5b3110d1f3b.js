@@ -1,0 +1,2 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return s}});var t=r(d[0]),n=r(d[1]),u=r(d[2]),o=r(d[3]);function s(){return(0,o.jsxs)(u.Root,{children:[(0,o.jsx)(n.StatusBar,{style:"dark"}),(0,o.jsx)(t.Slot,{})]})}},767,[772,559,771,6]);
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),e.Root=function({children:o}){return(0,t.jsx)(n.SafeAreaProvider,{children:o})};var n=r(d[0]),t=r(d[1])},771,[271,6]);

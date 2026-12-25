@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-visual" />
+    <title>廁所在哪｜台南公廁地圖</title>
+    <meta name="description" content="台南市 1,765 處公廁地圖。一鍵找到最近的廁所，可篩選無障礙、尿布台、親子廁所與性別友善廁所。" />
+    <meta name="theme-color" content="#0B57D0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="廁所在哪" />
+    <link rel="manifest" href="/toilet-map/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/toilet-map/favicon.png" />
+    <link rel="apple-touch-icon" href="/toilet-map/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin />
+    <link rel="stylesheet" href="/toilet-map/vendor/maplibre-gl.css" />
+    <script id="maplibre-js" defer src="/toilet-map/vendor/maplibre-gl.js"></script>
+    <style>
+      html, body, #root { height: 100%; }
+      body { margin: 0; overflow: hidden; overscroll-behavior: none; background: #f8f4f0; -webkit-tap-highlight-color: transparent; }
+      #root { display: flex; position: fixed; inset: 0; }
+      button { font: inherit; }
+      :focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+      input:focus-visible { outline: none; }
+
+      .sheet { position: absolute; top: 0; left: 0; right: 0; background: #fff; border-radius: 20px 20px 0 0; box-shadow: 0 -2px 16px rgba(17, 28, 46, 0.18); will-change: transform; touch-action: pan-x pan-y; }
+      .sheet-body { display: flex; flex-direction: column; }
+      .sheet-grip { flex: none; display: flex; justify-content: center; width: 100%; padding: 10px 0 12px; border: 0; background: none; cursor: grab; touch-action: none; }
+      .sheet-grip span { width: 40px; height: 5px; border-radius: 3px; background: #c3cad6; }
+      .scroller { flex: 1; min-height: 0; height: 100%; box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+
+      .me-dot { width: 18px; height: 18px; border-radius: 50%; background: #1a73e8; border: 3px solid #fff; box-shadow: 0 0 0 8px rgba(26, 115, 232, 0.2), 0 1px 5px rgba(0, 0, 0, 0.35); }
+      .map-failed { position: absolute; inset: 0 0 160px; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 24px; text-align: center; font: 16px/1.5 -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; color: #111c2e; }
+      .map-failed p { margin: 0; }
+      .map-failed button { height: 44px; padding: 0 20px; border: 0; border-radius: 12px; color: #fff; font-weight: 600; }
+      .maplibregl-ctrl-top-right { top: calc(env(safe-area-inset-top) + 122px); }
+
+      .boot { margin: auto; font: 600 17px/1.5 -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; color: #56627a; }
+      @media (prefers-reduced-motion: reduce) { .sheet { transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <noscript>這個地圖需要開啟 JavaScript 才能使用。</noscript>
+    <div id="root"><p class="boot">載入台南公廁地圖…</p></div>
+  <script src="/toilet-map/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/toilet-map/_expo/static/js/web/__common-c60f68fad96d26bdf46b2f9433e3b2b3.js" defer></script><script src="/toilet-map/_expo/static/js/web/entry-1f92887fe3bd238a7341fc1279286926.js" defer></script>
+</body>
+</html>
