@@ -1,0 +1,15 @@
+{
+  "name": "廁所在哪",
+  "short_name": "廁所在哪",
+  "description": "台南公廁地圖",
+  "lang": "zh-Hant-TW",
+  "start_url": "/toilet-map/",
+  "scope": "/toilet-map/",
+  "display": "standalone",
+  "background_color": "#F8F4F0",
+  "theme_color": "#0B57D0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
