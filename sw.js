@@ -6,7 +6,7 @@ self.addEventListener('push', (e) => {
   try {
     news = e.data.json();
   } catch {}
-  e.waitUntil(self.registration.showNotification(news.title || '廁所在哪', {
+  e.waitUntil(self.registration.showNotification(news.title || '台灣廁所地圖', {
     body: news.body || '有新的回報等你處理。', icon: 'icon-192.png', badge: 'icon-192.png', tag: 'review', renotify: true,
   }));
 });
